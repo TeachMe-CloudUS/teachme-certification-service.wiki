@@ -1,6 +1,4 @@
-## API REST del Servicio de Certificación
-
-### Visión General
+## Visión General
 
 El **Servicio de Certificación** gestiona la creación, administración y eliminación de certificados para estudiantes que han completado un curso con éxito en la plataforma **TeachMe**. La API permite la generación de certificados digitales, su almacenamiento seguro y la interacción con otros servicios como **Student-Service** y **Notification-Service**.
 
