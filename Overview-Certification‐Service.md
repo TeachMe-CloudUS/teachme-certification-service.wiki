@@ -92,6 +92,43 @@ La imagen anterior muestra una **prueba de componente** ejecutada con Cypress pa
 
 
 
+# **Frontend**
+
+El frontend de la plataforma **TeachMe** proporciona una experiencia única. A continuación, se describe el flujo del proceso, desde la visualización del curso hasta la obtención de los certificados, con imágenes que ilustran cada paso.
+
+---
+
+### **Vista del Curso**
+
+Al seleccionar un curso en la plataforma, se muestra una vista detallada con la descripción del curso, las horas de contenido y las lecciones disponibles. El estudiante puede navegar por las lecciones, completarlas y, una vez terminado, marcar el curso como completado. Esto se logra haciendo clic en los tres puntos del curso para desplegar la opción, o directamente en el botón verde **"Complete Course"** que aparece al finalizar todas las lecciones.
+
+<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/298c041c-2591-413c-a15d-2679df93a8b7" /><br>
+
+En esta imagen, podemos observar la interfaz principal del curso **Fundamentals of Sleep Schedules**, con la posibilidad de completar el curso una vez que se han revisado todas las lecciones.
+
+---
+
+### **Finalización del Curso**
+
+Una vez que el estudiante marca todas las lecciones como completadas, puede hacer clic en el botón "Complete Course". Esto activa una animación con confeti en la pantalla, indicando que el curso se completó exitosamente. Además, el estudiante recibe una notificación informándole que el certificado correspondiente ha sido generado y está disponible.
+
+<img width="1000" alt="Completed Course" src="https://github.com/user-attachments/assets/KByBQQZq8dru4cu5BCu14j" /> <br>
+La imagen muestra la animación de confeti que celebra la finalización del curso, lo que mejora la experiencia del usuario al darle un toque interactivo y motivador.
+
+---
+
+### **Vista de Certificados**
+
+En la sección de certificados, el estudiante puede ver todos los certificados obtenidos. La interfaz presenta los certificados con un diseño limpio, y ofrece la opción de descargarlos directamente desde esta vista, proporcionando comodidad y accesibilidad.
+
+<img width="1000" alt="Certificates View" src="https://github.com/user-attachments/assets/RDxjaCqypMAbxVoppEyzjx" /> <br>
+En esta imagen se observa la sección de certificados, donde el estudiante puede ver su certificado correspondiente al curso **Fundamentals of Sleep Schedules** y descargarlo en formato PDF.
+
+---
+
+El frontend está diseñado para guiar al estudiante de manera intuitiva a lo largo de todo el proceso, desde la inscripción en un curso hasta la obtención de los certificados, asegurando una experiencia fluida y satisfactoria.
+
+
 ### Integración con TeachMe
 El servicio está completamente integrado con la plataforma TeachMe. Los estudiantes pueden:
 - Ver sus certificados en la vista de cursos completados.
