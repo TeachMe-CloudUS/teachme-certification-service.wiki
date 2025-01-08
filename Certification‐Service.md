@@ -180,7 +180,7 @@ En esta imagen se puede observar el resumen de los endpoints disponibles en nues
 ---
 
 <img width="1000" alt="Swagger Detail" src="https://github.com/user-attachments/assets/e9c356cc-30a0-406c-8151-fa2c9494b3bb" /> <br>
-Esta imagen muestra un ejemplo de endpoint con parámetros específicos y la posibilidad de ejecutarlo directamente desde la interfaz de Swagger.
+Esta imagen muestra el endpoint para recuperar los certificados, que incluye los parámetros `student_id` y `course_id`. Estos parámetros se utilizan para recuperar un certificado específico, y el endpoint puede ejecutarse directamente desde la interfaz de Swagger.
 
 
 ### Integración con TeachMe
