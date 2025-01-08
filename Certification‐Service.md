@@ -145,7 +145,7 @@ Al seleccionar un curso en la plataforma, se muestra una vista detallada con la 
 
 <img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/a73e52e4-f5f8-45d6-99c3-6f1847ffbbc1" /><br>
 
-En esta imagen, podemos observar la interfaz principal del curso **Fundamentals of Sleep Schedules**, con la posibilidad de completar el curso una vez que se han revisado todas las lecciones.
+En esta imagen, podemos observar la interfaz principal del curso Fundamentals of Sleep Schedules, con la posibilidad de completar el curso una vez que se han revisado todas las lecciones.
 
 ---
 
