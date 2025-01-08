@@ -1,6 +1,6 @@
 El **Certification-Service** es responsable de la creación y gestión de certificados para estudiantes que han completado con éxito un curso en la plataforma **TeachMe**. Su función principal es certificar a los estudiantes mediante la generación de un certificado firmado en formato PDF. La información sobre los estudiantes, los cursos y el enlace al certificado PDF se almacena en MongoDB, mientras que los archivos de los certificados se guardan en Azure Blob Storage. El microservicio incluye diversas operaciones, como la certificación de un estudiante, la recuperación de certificados anteriores, la actualización del apellido de un estudiante y la eliminación de certificados. Además, el servicio cuenta con mecanismos de validación y control para garantizar que el proceso de certificación se lleve a cabo correctamente.
 
-##Nivel de acabado
+## Nivel de acabado
 
 El servicio de certificación está diseñado con una arquitectura robusta y moderna, aprovechando diversas tecnologías para asegurar su funcionalidad y escalabilidad. (Las evidencias se pueden ver en la página de la documentación principal):
 
