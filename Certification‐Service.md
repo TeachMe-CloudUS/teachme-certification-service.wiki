@@ -195,3 +195,4 @@ El servicio está completamente integrado con la plataforma TeachMe. Los estudia
 - Ver sus certificados en la vista de cursos completados.
 - Descargar certificados directamente desde la aplicación.
 - Recibir notificaciones en tiempo real sobre nuevos certificados disponibles.
+- El imagen está disponible en docker: lydpayus/teachme-certification-service
