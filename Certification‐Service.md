@@ -167,8 +167,9 @@ En la sección de certificados, el estudiante puede ver todos los certificados o
 En esta imagen se observa la sección de certificados, donde el estudiante puede ver su certificado correspondiente al curso **Fundamentals of Sleep Schedules** y descargarlo en formato PDF.
 
 ---
+
 ### Certificado de Finalización
-![Certificate](https://github.com/user-attachments/assets/fc1f76aa-cb2a-4e59-b2c7-86eec45b24f2)
+<img width="1000" alt="Swagger Overview" src="https://github.com/user-attachments/assets/fc1f76aa-cb2a-4e59-b2c7-86eec45b24f2" /> <br>
 Cuando el usuario haga clic en el botón de descarga, este certificado se abrirá en una nueva pestaña. El certificado incluye información sobre el estudiante, el curso completado y está firmado por el servicio.
 
 Además, el certificado contiene un código QR que, en futuras versiones del software, podría habilitar una funcionalidad de validación. Esto permitirá al usuario escanear el código QR para verificar la autenticidad del certificado.
