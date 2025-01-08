@@ -169,7 +169,7 @@ En esta imagen se observa la sección de certificados, donde el estudiante puede
 ---
 
 ### Certificado de Finalización
-<img width="300" alt="Swagger Overview" src="https://github.com/user-attachments/assets/fc1f76aa-cb2a-4e59-b2c7-86eec45b24f2" /> <br>
+<img width="400" alt="Swagger Overview" src="https://github.com/user-attachments/assets/fc1f76aa-cb2a-4e59-b2c7-86eec45b24f2" /> <br>
 Cuando el usuario haga clic en el botón de descarga, este certificado se abrirá en una nueva pestaña. El certificado incluye información sobre el estudiante, el curso completado y está firmado por el servicio.
 
 Además, el certificado contiene un código QR que, en futuras versiones del software, podría habilitar una funcionalidad de validación. Esto permitirá al usuario escanear el código QR para verificar la autenticidad del certificado.
