@@ -33,13 +33,45 @@ El microservicio de Certificación gestiona la generación y administración de 
 6. **Escucha de Eventos**
    - **Ejemplo:** `CourseCompletedEvent` es recibido del Student-Service para iniciar automáticamente la creación de un certificado.
 
-### Tecnologías y Arquitectura
+### Tecnologías
+
+
 - **Base de Datos:** MongoDB para almacenar metadatos y enlaces a los certificados.
 - **Almacenamiento en la Nube:** Azure Blob Storage para asegurar la disponibilidad y escalabilidad de los certificados.
 - **Control de Versiones:** Gestión del código fuente con GitHub.
 - **Automatización de Pruebas:** Uso de GitHub Actions para pruebas unitarias e integración.
 - **Contenedores:** Docker para crear una imagen del servicio y garantizar despliegues consistentes.
 - **Notificaciones:** Kafka para generar eventos que se integran con Notification-Service.
+
+### Arquitectura
+![image](https://github.com/user-attachments/assets/e20f8a14-9df1-41bc-866f-d1fa8c911f8d)
+---
+
+### **Interacción del usuario**
+- Un estudiante o usuario interactúa con la aplicación web (frontend) por medio de una solicitud HTTP.
+- Estas solicitudes pueden incluir acciones como la consulta de certificados existentes, la descarga de certificados, o la generación de nuevos certificados tras completar un curso.
+
+
+### **Certificación y almacenamiento**
+- El **Certification-Service** procesa estas solicitudes. Este servicio incluye varios componentes:
+  - **Certificate Generator**: Genera certificados en formato PDF para los estudiantes que completan los cursos con éxito.
+  - **PDF Signer**: Firma digitalmente los certificados para garantizar su autenticidad.
+- Los metadatos (información del estudiante, curso y enlace al certificado) se almacenan en **MongoDB**.
+- Los certificados en formato PDF se almacenan físicamente en **Azure Blob Storage**, garantizando su disponibilidad y seguridad.
+
+### **Eventos Kafka**
+- El Certification-Service está conectado a **Kafka**, que se utiliza como sistema de mensajería.
+  - Cuando un estudiante completa un curso, se genera un evento **course-completed** que se publica en Kafka.
+  - Cuando se crea un nuevo certificado, se genera un evento **certificate-created** que también se publica en Kafka.
+
+### **Consumidores de Kafka**
+- **Student-Service**:
+  - Consume eventos **course-completed** para identificar cuando un estudiante finaliza un curso.
+  - Consume eventos **certificate-created** para actualizar su información y permitir al estudiante acceder a sus certificados.
+- **Notification-Service**:
+  - Consume eventos **certificate-created** para enviar notificaciones al estudiante, informándole que su nuevo certificado está disponible.
+
+---
 
 ### Pruebas e Integraciones
 - **Pruebas de Componentes:** Validación de APIs y base de datos con casos positivos y negativos.
@@ -52,8 +84,3 @@ El servicio está completamente integrado con la plataforma TeachMe. Los estudia
 - Ver sus certificados en la vista de cursos completados.
 - Descargar certificados directamente desde la aplicación.
 - Recibir notificaciones en tiempo real sobre nuevos certificados disponibles.
-
-### Publicación y Disponibilidad
-- **Certificados Firmados:** Todos los certificados generados incluyen una firma digital para asegurar su autenticidad.
-- **Escalabilidad:** La arquitectura está diseñada para manejar grandes volúmenes de solicitudes y datos.
-- **Despliegue en la Nube:** Implementación optimizada para asegurar disponibilidad y rendimiento.
