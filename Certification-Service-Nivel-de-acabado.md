@@ -1,13 +1,13 @@
 ## Nivel de acabado
 
-El servicio de certificación está diseñado con una arquitectura robusta y moderna, aprovechando diversas tecnologías para asegurar su funcionalidad y escalabilidad. **Así que hemos logrado un nivel hasta 9 puntos**. (Las evidencias se pueden ver en la página de la documentación principal):
+El servicio de certificación está diseñado con una arquitectura robusta y moderna, aprovechando diversas tecnologías para asegurar su funcionalidad y escalabilidad. **Así que hemos logrado un nivel hasta 9 puntos**:
 
 - **Almacenamiento de Enlaces con MongoDB**: MongoDB, una base de datos NoSQL, se utiliza para almacenar todos los metadatos (datos de los estudiantes, datos de los cursos) y los enlaces a los certificados generados. Esto permite un acceso rápido y eficiente a los datos.
 - **Almacenamiento de Certificados en Azure Blob Storage**: Los certificados en formato PDF se almacenan en Azure Blob Storage. Esta solución de almacenamiento en la nube garantiza la disponibilidad, seguridad y escalabilidad necesarias para manejar grandes volúmenes de datos.
 - **Control de Versiones con GitHub**: El desarrollo del servicio se gestiona mediante GitHub, lo que facilita la colaboración entre los desarrolladores y mantiene un control preciso de las versiones del código fuente.
 - **Pruebas Automáticas con GitHub Actions**: Para asegurar la calidad del software, se implementan pruebas automáticas utilizando GitHub Actions. Estas pruebas incluyen tanto pruebas unitarias como de integración, garantizando que cada componente del sistema funcione correctamente.
 - **Implementación con Docker**: Se ha creado una imagen de Docker del servicio, la cual se despliega en DockerHub. Esto permite que el servicio sea fácilmente desplegable en diferentes entornos de manera consistente.
-- **Pruebas de Componentes**: Las principales componentes del servicio, como la base de datos y las APIs, son sometidas a pruebas tanto positivas como negativas para verificar su comportamiento en diversas situaciones.
+- **Pruebas de Componentes**: Las principales componentes del servicio, como la base de datos (7 pruebas) y las APIs (20 pruebas). Son sometidas a pruebas tanto positivas como negativas para verificar su comportamiento en diversas situaciones.
 - **Pruebas de Integración con la Base de Datos**: La integración con MongoDB es verificada automáticamente también como parte del flujo de trabajo de GitHub Actions, asegurando que el servicio interactúe correctamente con la base de datos.
 - **Integración en la Aplicación TeachMe**: El servicio está completamente integrado en la aplicación TeachMe. Desde la vista de cursos completados de un estudiante, este puede ver los cursos que ha finalizado y, mediante un botón, acceder y descargar el certificado correspondiente.
 - **Gestión de Certificados por Estudiante**: Los estudiantes tienen la posibilidad de consultar todos sus certificados o buscar un certificado específico de un curso en particular, ofreciendo flexibilidad y accesibilidad.(API Rest con GET, POST, PUT y DELETE)
