@@ -33,6 +33,8 @@ El microservicio de Certificación gestiona la generación y administración de 
 6. **Escucha de Eventos**
    - **Ejemplo:** `CourseCompletedEvent` es recibido del Student-Service para iniciar automáticamente la creación de un certificado.
 
+
+
 ### Tecnologías
 
 
