@@ -102,7 +102,7 @@ El frontend de la plataforma **TeachMe** proporciona una experiencia única. A c
 
 Al seleccionar un curso en la plataforma, se muestra una vista detallada con la descripción del curso, las horas de contenido y las lecciones disponibles. El estudiante puede navegar por las lecciones, completarlas y, una vez terminado, marcar el curso como completado. Esto se logra haciendo clic en los tres puntos del curso para desplegar la opción, o directamente en el botón verde **"Complete Course"** que aparece al finalizar todas las lecciones.
 
-<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/298c041c-2591-413c-a15d-2679df93a8b7" /><br>
+<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/a73e52e4-f5f8-45d6-99c3-6f1847ffbbc1" /><br>
 
 En esta imagen, podemos observar la interfaz principal del curso **Fundamentals of Sleep Schedules**, con la posibilidad de completar el curso una vez que se han revisado todas las lecciones.
 
@@ -112,7 +112,8 @@ En esta imagen, podemos observar la interfaz principal del curso **Fundamentals 
 
 Una vez que el estudiante marca todas las lecciones como completadas, puede hacer clic en el botón "Complete Course". Esto activa una animación con confeti en la pantalla, indicando que el curso se completó exitosamente. Además, el estudiante recibe una notificación informándole que el certificado correspondiente ha sido generado y está disponible.
 
-<img width="1000" alt="Completed Course" src="https://github.com/user-attachments/assets/KByBQQZq8dru4cu5BCu14j" /> <br>
+<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/298c041c-2591-413c-a15d-2679df93a8b7" /><br>
+ <br>
 La imagen muestra la animación de confeti que celebra la finalización del curso, lo que mejora la experiencia del usuario al darle un toque interactivo y motivador.
 
 ---
