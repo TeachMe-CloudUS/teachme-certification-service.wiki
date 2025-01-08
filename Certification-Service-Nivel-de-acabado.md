@@ -32,4 +32,4 @@ El tiempo invertido en el proyecto fue significativo debido a los desafíos en l
 - **Julian**: 95 horas
 - **Lydia**: 120 horas
 
-Debido a la menor experiencia en este tipo de proyectos, el **relación entre el tiempo invertido y el resultado obtenido** no fue óptima. Sin embargo, el proyecto brindó una gran oportunidad para aprender y mejorar las habilidades en el desarrollo de microservicios y la integración de sistemas. Estos desafíos nos sirvieron para ganar valiosa experiencia que será útil en futuros proyectos..
+Debido a la menor experiencia en este tipo de proyectos, el **relación entre el tiempo invertido y el resultado obtenido** no fue óptima. Al principio, trabajábamos mucho juntos a través de un PC. Más tarde, fue posible dividir mejor las tareas. Sin embargo, el proyecto brindó una gran oportunidad para aprender y mejorar las habilidades en el desarrollo de microservicios y la integración de sistemas. Estos desafíos nos sirvieron para ganar valiosa experiencia que será útil en futuros proyectos y trabajos. 
