@@ -1,37 +1,86 @@
-## API REST del Servicio de Certificacióndfdf
+## API REST del Servicio de Certificación
+
+### Visión General
+
+El **Servicio de Certificación** gestiona la creación, administración y eliminación de certificados para estudiantes que han completado un curso con éxito en la plataforma **TeachMe**. La API permite la generación de certificados digitales, su almacenamiento seguro y la interacción con otros servicios como **Student-Service** y **Notification-Service**.
 
 ### Responsabilidades Principales
-El microservicio de Certificación gestiona la generación y administración de certificados para los estudiantes que completan un curso en la plataforma **TeachMe**. Sus principales responsabilidades incluyen:
-- Creación de certificados en formato PDF, firmados digitalmente para asegurar su autenticidad.
-- Almacenamiento seguro de certificados en Azure Blob Storage.
-- Publicación de eventos para notificar sobre nuevos certificados.
-- Integración con otros servicios de la plataforma, como Student-Service y Notification-Service.
 
-### Funciones Principales
-1. **Certificar Estudiante**
-   - **Endpoint:** `POST /certify`
-   - **Descripción:** Genera un certificado en formato PDF para un estudiante que haya completado un curso exitosamente.
-   - **Lógica:** Crea el certificado firmado y almacena el enlace en MongoDB.
+- **Generación de Certificados**: Crear certificados digitales firmados en formato PDF para estudiantes que han completado un curso.
+- **Disponibilidad de Certificados**: Proporcionar los certificados generados a los estudiantes para su descarga directa o mediante un enlace.
+- **Modificación de Certificados**: Permitir modificar certificados ya emitidos, por ejemplo, para corregir nombres o apellidos.
+- **Eliminación de Certificados**: Ofrecer la posibilidad de eliminar todos los certificados de un estudiante o certificados específicos de un curso.
+- **Almacenamiento Seguro**: Los certificados se almacenan de manera segura en **Azure Blob Storage**.
+- **Notificación de Eventos**: Enviar eventos como `CertificateCreatedEvent` para notificar a otros servicios como **Notification-Service**.
+- **Integración con Otros Servicios**: Se integra con servicios como **Student-Service** para realizar un seguimiento del progreso de los estudiantes y enviar notificaciones.
 
-2. **Consultar Certificados**
-   - **Endpoint:** `GET /certificates/{studentId}`
-   - **Descripción:** Recupera todos los certificados asociados a un estudiante o un certificado específico de un curso.
-   - **Lógica:** Valida la existencia del estudiante y retorna los certificados almacenados.
+### Desafíos en la Implementación
 
-3. **Actualizar Certificado**
-   - **Endpoint:** `PUT /certificates/{certificateId}`
-   - **Descripción:** Actualiza un certificado existente, como en casos de corrección de apellidos.
-   - **Lógica:** Genera un nuevo certificado con los nuevos apellidos y elimina el anterior.
+El proyecto fue desarrollado utilizando **Flask/Python**, lo que presentó algunas dificultades, especialmente en términos de integración con otros sistemas. Aunque Flask es un framework flexible y ligero, la implementación de múltiples integraciones manuales resultó ser más compleja de lo esperado. Esto incrementó la complejidad y los tiempos de desarrollo.
 
-4. **Eliminar Certificado**
-   - **Endpoint:** `DELETE /certificates/{certificateId}`
-   - **Descripción:** Elimina un certificado de la base de datos y su correspondiente archivo en el almacenamiento.
+Para futuros proyectos, se recomienda considerar el uso de una tecnología diferente que proporcione una mejor integración y una estructura más sencilla. Un marco de trabajo más centrado en microservicios o una plataforma que ofrezca más soporte nativo para integraciones podría ser una opción más adecuada.
 
-5. **Gestión de Eventos**
-   - **Ejemplo:** `CertificateCreatedEvent` notifica al Notification-Service sobre la creación de un nuevo certificado.
+### Endpoints de la API
 
-6. **Escucha de Eventos**
-   - **Ejemplo:** `CourseCompletedEvent` es recibido del Student-Service para iniciar automáticamente la creación de un certificado.
+#### 1. Certificar a un Estudiante
+
+- **Endpoint**: `POST /api/v1/certify`
+- **Descripción**: Genera un certificado para un estudiante que ha completado un curso con éxito.
+- **Respuesta**:
+  - **Éxito (201)**: Certificado creado correctamente.
+  - **Error (409)**: El certificado ya existe.
+  - **Error (400)**: Datos de solicitud inválidos.
+
+#### 2. Obtener Todos los Certificados de un Estudiante
+
+- **Endpoint**: `GET /api/v1/certificates/<student_id>`
+- **Descripción**: Obtiene todos los certificados de un estudiante específico.
+- **Respuesta**:
+  - **Éxito (200)**: Lista de certificados.
+  - **No encontrado (404)**: No se encontraron certificados para el estudiante.
+
+#### 3. Obtener Certificado para un Curso Específico
+
+- **Endpoint**: `GET /api/v1/certificates/<student_id>/<course_id>`
+- **Descripción**: Obtiene el certificado de un estudiante para un curso específico.
+- **Respuesta**:
+  - **Éxito (200)**: Certificado.
+  - **No encontrado (404)**: Certificado no encontrado.
+
+#### 4. Eliminar Todos los Certificados de un Estudiante
+
+- **Endpoint**: `DELETE /api/v1/certificates/<student_id>`
+- **Descripción**: Elimina todos los certificados de un estudiante específico.
+- **Respuesta**:
+  - **Éxito (200)**: Número de certificados eliminados.
+  - **No encontrado (404)**: No se encontraron certificados para el estudiante.
+  - **Error (500)**: Error en el servidor al eliminar los certificados.
+
+#### 5. Eliminar Certificado de un Curso Específico
+
+- **Endpoint**: `DELETE /api/v1/certificate/<student_id>/<course_id>`
+- **Descripción**: Elimina el certificado de un curso específico para un estudiante.
+- **Respuesta**:
+  - **Éxito (200)**: Certificado eliminado correctamente.
+  - **No encontrado (404)**: Certificado no encontrado.
+  - **Error (500)**: Error en el servidor al eliminar el certificado.
+
+#### 6. Actualizar Certificado
+
+- **Endpoint**: `PUT /api/v1/certificate/<student_id>/<course_id>`
+- **Descripción**: Actualiza un certificado (por ejemplo, para corregir el nombre).
+- **Respuesta**:
+  - **Éxito (200)**: Certificado actualizado correctamente.
+  - **Error (400)**: Error al actualizar el certificado.
+  - **Error (500)**: Error en el servidor al actualizar el certificado.
+
+### Manejo de Errores
+
+- **400 Bad Request**: Si la solicitud contiene datos inválidos o incompletos.
+- **404 Not Found**: Si no se encuentran certificados para el estudiante o curso indicado.
+- **409 Conflict**: Si el certificado ya existe.
+- **500 Internal Server Error**: Si ocurre un error en el servidor.
+
 
 
 
