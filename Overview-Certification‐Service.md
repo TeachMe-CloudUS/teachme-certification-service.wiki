@@ -112,7 +112,7 @@ En esta imagen, podemos observar la interfaz principal del curso **Fundamentals 
 
 Una vez que el estudiante marca todas las lecciones como completadas, puede hacer clic en el botón "Complete Course". Esto activa una animación con confeti en la pantalla, indicando que el curso se completó exitosamente. Además, el estudiante recibe una notificación informándole que el certificado correspondiente ha sido generado y está disponible.
 
-<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/298c041c-2591-413c-a15d-2679df93a8b7" /><br>
+<img width="1000" alt="Completed_Course_View" src="https://github.com/user-attachments/assets/7bfdf5ef-8535-422b-acd3-166119493f02" /><br>
  <br>
 La imagen muestra la animación de confeti que celebra la finalización del curso, lo que mejora la experiencia del usuario al darle un toque interactivo y motivador.
 
