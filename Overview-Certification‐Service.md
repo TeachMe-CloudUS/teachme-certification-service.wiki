@@ -75,9 +75,22 @@ El microservicio de Certificación gestiona la generación y administración de 
 
 ### Pruebas e Integraciones
 - **Pruebas de Componentes:** Validación de APIs y base de datos con casos positivos y negativos.
-- **Pruebas de Integración:** Verificación de la interacción con MongoDB y Azure Blob Storage.
-- **Pruebas End-to-End:** Uso de Cypress para validar la funcionalidad de visualización de certificados en la interfaz de usuario.
+- **Pruebas de Integración:** Verificación de la interacción con MongoDB y Azure Blob Storage. <br>
+<img width="1000" alt="GitHub-Actions" src="https://github.com/user-attachments/assets/2b206f9b-7b83-4b3a-9453-64e80d14d4cd" /> <br>
+Esta imagen muestra la ejecución del flujo de trabajo de **GitHub Actions** con pruebas automáticas incluyendo pruebas automáticas de componentes e integración.
+
 - **Validación de Datos:** Modelos robustos para garantizar la integridad de datos de estudiantes y cursos.
+- **Pruebas IU:** Uso de Cypress para validar la funcionalidad de visualización de certificados en la interfaz de usuario. <br>
+
+<img width="1000" alt="UI-E-E-Test" src="https://github.com/user-attachments/assets/aaad1695-acee-4c56-95cb-c6f1548675b4" /> <br>
+Esta imagen por encima muestra una **prueba de extremo a extremo** ejecutada con Cypress, simulando el flujo del usuario desde el registro hasta la página final donde se muestran todos los certificados. La prueba valida la integración y funcionalidad de todo el proceso, garantizando que los usuarios puedan acceder a sus certificados sin problemas.<br>
+
+<img width="1000" alt="UI-Component-Test" src="https://github.com/user-attachments/assets/3277c286-f9a6-4080-a5a5-5e7e5a39c2ad" /> <br>
+Esta imagen por encima muestra la **prueba de componente** ejecutada con Cypress para verificar la correcta funcionalidad de la descarga de certificados. La prueba asegura que los certificados se muestran correctamente y que el botón de descarga funciona adecuadamente.
+
+
+
+
 
 ### Integración con TeachMe
 El servicio está completamente integrado con la plataforma TeachMe. Los estudiantes pueden:
