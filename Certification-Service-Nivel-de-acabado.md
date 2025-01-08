@@ -2,7 +2,7 @@ El **Certification-Service** es responsable de la creación y gestión de certif
 
 ## Nivel de acabado
 
-El servicio de certificación está diseñado con una arquitectura robusta y moderna, aprovechando diversas tecnologías para asegurar su funcionalidad y escalabilidad. (Las evidencias se pueden ver en la página de la documentación principal):
+El servicio de certificación está diseñado con una arquitectura robusta y moderna, aprovechando diversas tecnologías para asegurar su funcionalidad y escalabilidad. **Así que hemos logrado un viel hasta 9 puntos**. (Las evidencias se pueden ver en la página de la documentación principal):
 
 - **Almacenamiento de Enlaces con MongoDB**: MongoDB, una base de datos NoSQL, se utiliza para almacenar todos los metadatos (datos de los estudiantes, datos de los cursos) y los enlaces a los certificados generados. Esto permite un acceso rápido y eficiente a los datos.
 - **Almacenamiento de Certificados en Azure Blob Storage**: Los certificados en formato PDF se almacenan en Azure Blob Storage. Esta solución de almacenamiento en la nube garantiza la disponibilidad, seguridad y escalabilidad necesarias para manejar grandes volúmenes de datos.
