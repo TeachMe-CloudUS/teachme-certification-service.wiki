@@ -135,7 +135,7 @@ La imagen anterior muestra una **prueba de componente** ejecutada con Cypress pa
 
 # **Frontend**
 
-El frontend de la plataforma **TeachMe** proporciona una experiencia uniforma. A continuación, se describe el flujo del proceso, desde la visualización del curso hasta la obtención de los certificados, con imágenes que ilustran cada paso.
+El frontend de la plataforma TeachMe proporciona una experiencia uniforme y consistente en toda la aplicación. A continuación, se describe el flujo del proceso, desde la visualización del curso hasta la obtención de los certificados, con imágenes que ilustran cada paso.
 
 ---
 
@@ -168,7 +168,19 @@ En esta imagen se observa la sección de certificados, donde el estudiante puede
 
 ---
 
-El frontend está diseñado para guiar al estudiante de manera intuitiva a lo largo de todo el proceso, desde la inscripción en un curso hasta la obtención de los certificados, asegurando una experiencia fluida y satisfactoria.
+### Documentación de las operaciones de la API con Swagger
+
+Swagger API ha sido integrado en el servicio de certificación utilizando el paquete de Python **Flasgger**. Esto permite que las API sean documentadas y probadas de manera interactiva, mejorando la usabilidad para los desarrolladores.
+
+---
+
+<img width="1000" alt="Swagger Overview" src="https://github.com/user-attachments/assets/de795960-22dc-4a2c-bd03-d59018d19dd2" /> <br>
+En esta imagen se puede observar el resumen de los endpoints disponibles en nuestro servicio de certificación.
+
+---
+
+<img width="1000" alt="Swagger Detail" src="https://github.com/user-attachments/assets/e9c356cc-30a0-406c-8151-fa2c9494b3bb" /> <br>
+Esta imagen muestra un ejemplo de endpoint con parámetros específicos y la posibilidad de ejecutarlo directamente desde la interfaz de Swagger.
 
 
 ### Integración con TeachMe
