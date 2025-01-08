@@ -12,22 +12,22 @@ El servicio de certificación está diseñado con una arquitectura robusta y mod
 - **Integración en la Aplicación TeachMe**: El servicio está completamente integrado en la aplicación TeachMe. Desde la vista de cursos completados de un estudiante, este puede ver los cursos que ha finalizado y, mediante un botón, acceder y descargar el certificado correspondiente.
 - **Gestión de Certificados por Estudiante**: Los estudiantes tienen la posibilidad de consultar todos sus certificados o buscar un certificado específico de un curso en particular, ofreciendo flexibilidad y accesibilidad.(API Rest con GET, POST, PUT y DELETE). 
 - **Documentación con Swagger**: El API REST es documentando con Swagger.
-- **Generación de Eventos y Notificaciones**: Cada vez que se crea un certificado, el servicio genera un evento de Kafka. Este evento desencadena una notificación a través del Notification-Service, que se muestra en el frontend de la aplicación, informando al estudiante sobre el nuevo certificado disponible.
+- **Generación de Eventos y Notificaciones**: Cada vez que se crea un certificado, el servicio genera un evento de Kafka. Este evento desencadena una notificación a través del Notification-Service, que se muestra en el frontend de la aplicación, informando al estudiante sobre el nuevo certificado disponible y también esto permite mandar un correo con esa información. 
 - **Escucha de Eventos Course-Completed**: El servicio está configurado para escuchar el Kakfa-evento **Course-Completed** del Student-Service. Cuando un estudiante completa un curso, el servicio genera automáticamente el certificado correspondiente.
-- **Créacion de un Kafak-evento** El servicio produce un evento de Kafka una vez que se ha creado un certificado. Esto permite que otros servicios envíen notificaciones por correo electrónico y una notificación para informar al estudiante sobre el nuevo certificado creado.
 - **Validación de Datos de Estudiantes y Cursos**: El servicio incluye un modelo de datos para estudiantes y cursos que valida la integridad y precisión de los datos antes de su procesamiento, asegurando que los identificadores, los datos personales y los cursos sean correctos y estén completos.
 - **Frontend con rutas y navegación**: El front end permite solicitar, llamar y visualizar certificados. A través del front end se accede a las principales funcionalidades del servicio. 
 - **Pruebas de IU**: Las pruebas de interfaz de usuario se realizan con **Cypress** como pruebas de complementos y extremo a extremo (**End-to-End**), verificando específicamente la funcionalidad de visualización de certificados para garantizar el correcto funcionamiento de la interfaz.
 
 ## Desafíos en la Implementación
 
-El proyecto fue desarrollado utilizando **Flask/Python**, lo que presentó algunas dificultades, especialmente en términos de integración con otros sistemas. Aunque Flask es un framework flexible y ligero, la implementación de múltiples integraciones manuales resultó ser más compleja de lo esperado. Esto incrementó la complejidad y los tiempos de desarrollo.
+El proyecto fue desarrollado utilizando **Flask/Python**, lo que presentó algunas dificultades, especialmente en términos de integración con otros sistemas. Aunque Flask es un framework flexible y ligero, la implementación de múltiples integraciones manuales resultó ser más compleja de lo esperado. Esto incrementó la complejidad y los tiempos de desarrollo. Por ejemplo por la documentación con Swagger o otras librerías. 
 
 Para futuros proyectos, se recomienda considerar el uso de una tecnología diferente que proporcione una mejor integración y una estructura más sencilla. Un marco de trabajo más centrado en microservicios o una plataforma que ofrezca más soporte nativo para integraciones podría ser una opción más adecuada.
+Parece que una implementación con java habría sido más fácil. 
 
 ## Desafíos y Tiempo de Desarrollo
 
-El tiempo invertido en el proyecto fue significativo debido a los desafíos en la implementación y a la falta de experiencia en proyectos similares. A continuación, se detallan los tiempos estimados dedicados por cada miembro del equipo:
+El tiempo invertido en el proyecto fue significativo debido a los desafíos en la implementación y a la falta de experiencia en proyectos similares. A continuación, se detallan los tiempos dedicados por cada miembro del equipo:
 
 - **Julian**: 95 horas
 - **Lydia**: 120 horas
