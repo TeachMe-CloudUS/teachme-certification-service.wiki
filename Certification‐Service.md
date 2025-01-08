@@ -135,7 +135,7 @@ La imagen anterior muestra una **prueba de componente** ejecutada con Cypress pa
 
 # **Frontend**
 
-El frontend de la plataforma **TeachMe** proporciona una experiencia única. A continuación, se describe el flujo del proceso, desde la visualización del curso hasta la obtención de los certificados, con imágenes que ilustran cada paso.
+El frontend de la plataforma **TeachMe** proporciona una experiencia uniforma. A continuación, se describe el flujo del proceso, desde la visualización del curso hasta la obtención de los certificados, con imágenes que ilustran cada paso.
 
 ---
 
