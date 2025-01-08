@@ -72,23 +72,21 @@ El microservicio de Certificación gestiona la generación y administración de 
   - Consume eventos **certificate-created** para enviar notificaciones al estudiante, informándole que su nuevo certificado está disponible.
 
 ---
-
 ### Pruebas e Integraciones
-- **Pruebas de Componentes:** Validación de APIs y base de datos con casos positivos y negativos.
-- **Pruebas de Integración:** Verificación de la interacción con MongoDB y Azure Blob Storage. <br>
-<img width="1000" alt="GitHub-Actions" src="https://github.com/user-attachments/assets/2b206f9b-7b83-4b3a-9453-64e80d14d4cd" /> <br>
-Esta imagen muestra la ejecución del flujo de trabajo de **GitHub Actions** con pruebas automáticas incluyendo pruebas automáticas de componentes e integración.
+La ejecución de **GitHub Actions** permite la validación automatizada de las funcionalidades principales del servicio. Se realizan pruebas de componentes para validar las APIs y la base de datos con casos positivos y negativos, además de pruebas de integración que verifican la interacción con MongoDB. Estas pruebas aseguran que todas las partes del sistema operen de manera consistente y sin errores.
 
-- **Validación de Datos:** Modelos robustos para garantizar la integridad de datos de estudiantes y cursos.
-- **Pruebas IU:** Uso de Cypress para validar la funcionalidad de visualización de certificados en la interfaz de usuario. <br>
+<img width="1000" alt="GitHub-Actions" src="https://github.com/user-attachments/assets/2b206f9b-7b83-4b3a-9453-64e80d14d4cd" /> <br>
+La imagen muestra la ejecución del flujo de trabajo de **GitHub Actions** con pruebas automáticas, incluyendo tanto pruebas de componentes como pruebas de integración.
+
+Además, se implementaron modelos de validación para garantizar la integridad de los datos de estudiantes y cursos. Para la interfaz de usuario, se utilizaron pruebas automatizadas con Cypress, lo que asegura que todas las funcionalidades relacionadas con la visualización y acceso a los certificados operen correctamente.
 
 <img width="1000" alt="UI-E-E-Test" src="https://github.com/user-attachments/assets/aaad1695-acee-4c56-95cb-c6f1548675b4" /> <br>
-Esta imagen por encima muestra una **prueba de extremo a extremo** ejecutada con Cypress, simulando el flujo del usuario desde el registro hasta la página final donde se muestran todos los certificados. La prueba valida la integración y funcionalidad de todo el proceso, garantizando que los usuarios puedan acceder a sus certificados sin problemas.<br>
+La imagen anterior muestra una **prueba de extremo a extremo** ejecutada con Cypress, que simula el flujo completo del usuario desde el registro hasta la página final donde se muestran todos los certificados. Estas pruebas garantizan que los usuarios puedan navegar y acceder a sus certificados de manera fluida y sin problemas.
+
+También se realizaron pruebas específicas para componentes clave de la interfaz, como el botón de descarga de certificados. Estas pruebas aseguran que los certificados se muestren correctamente y que el botón de descarga funcione como se espera, fortaleciendo la experiencia de usuario.
 
 <img width="1000" alt="UI-Component-Test" src="https://github.com/user-attachments/assets/3277c286-f9a6-4080-a5a5-5e7e5a39c2ad" /> <br>
-Esta imagen por encima muestra la **prueba de componente** ejecutada con Cypress para verificar la correcta funcionalidad de la descarga de certificados. La prueba asegura que los certificados se muestran correctamente y que el botón de descarga funciona adecuadamente.
-
-
+La imagen anterior muestra una **prueba de componente** ejecutada con Cypress para validar la funcionalidad específica de la descarga de certificados.
 
 
 
