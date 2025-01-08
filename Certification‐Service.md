@@ -163,7 +163,7 @@ La imagen muestra la animación de confeti que celebra la finalización del curs
 
 En la sección de certificados, el estudiante puede ver todos los certificados obtenidos. La interfaz presenta los certificados con un diseño limpio, y ofrece la opción de descargarlos directamente desde esta vista, proporcionando comodidad y accesibilidad.
 
-<img width="1000" alt="Certificates View" src="https://github.com/user-attachments/assets/RDxjaCqypMAbxVoppEyzjx" /> <br>
+<img width="1000" alt="Certificates View" src="https://github.com/user-attachments/assets/af207029-38ed-42d0-9f1d-6cf9f8894d9f" /> <br>
 En esta imagen se observa la sección de certificados, donde el estudiante puede ver su certificado correspondiente al curso **Fundamentals of Sleep Schedules** y descargarlo en formato PDF.
 
 ---
