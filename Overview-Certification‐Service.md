@@ -14,12 +14,6 @@ El **Servicio de Certificación** gestiona la creación, administración y elimi
 - **Notificación de Eventos**: Enviar eventos como `CertificateCreatedEvent` para notificar a otros servicios como **Notification-Service**.
 - **Integración con Otros Servicios**: Se integra con servicios como **Student-Service** para realizar un seguimiento del progreso de los estudiantes y enviar notificaciones.
 
-### Desafíos en la Implementación
-
-El proyecto fue desarrollado utilizando **Flask/Python**, lo que presentó algunas dificultades, especialmente en términos de integración con otros sistemas. Aunque Flask es un framework flexible y ligero, la implementación de múltiples integraciones manuales resultó ser más compleja de lo esperado. Esto incrementó la complejidad y los tiempos de desarrollo.
-
-Para futuros proyectos, se recomienda considerar el uso de una tecnología diferente que proporcione una mejor integración y una estructura más sencilla. Un marco de trabajo más centrado en microservicios o una plataforma que ofrezca más soporte nativo para integraciones podría ser una opción más adecuada.
-
 ### Endpoints de la API
 
 #### 1. Certificar a un Estudiante
@@ -184,3 +178,20 @@ El servicio está completamente integrado con la plataforma TeachMe. Los estudia
 - Ver sus certificados en la vista de cursos completados.
 - Descargar certificados directamente desde la aplicación.
 - Recibir notificaciones en tiempo real sobre nuevos certificados disponibles.
+
+## Desafíos en la Implementación
+
+El proyecto fue desarrollado utilizando **Flask/Python**, lo que presentó algunas dificultades, especialmente en términos de integración con otros sistemas. Aunque Flask es un framework flexible y ligero, la implementación de múltiples integraciones manuales resultó ser más compleja de lo esperado. Esto incrementó la complejidad y los tiempos de desarrollo.
+
+Para futuros proyectos, se recomienda considerar el uso de una tecnología diferente que proporcione una mejor integración y una estructura más sencilla. Un marco de trabajo más centrado en microservicios o una plataforma que ofrezca más soporte nativo para integraciones podría ser una opción más adecuada.
+
+## Desafíos y Tiempo de Desarrollo
+
+El tiempo invertido en el proyecto fue significativo debido a los desafíos en la implementación y a la falta de experiencia en proyectos similares. A continuación, se detallan los tiempos estimados dedicados por cada miembro del equipo:
+
+- **Julian**: 95 horas
+- **Lydia**: 120 horas
+
+Debido a la menor experiencia en este tipo de proyectos, el **relación entre el tiempo invertido y el resultado obtenido** no fue óptima. Sin embargo, el proyecto brindó una gran oportunidad para aprender y mejorar las habilidades en el desarrollo de microservicios y la integración de sistemas. Estos desafíos nos sirvieron para ganar valiosa experiencia que será útil en futuros proyectos..
+
+
